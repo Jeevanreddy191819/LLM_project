@@ -14,11 +14,11 @@ role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analy
 difficulty = st.selectbox("Difficulty level", ["Beginner", "Intermediate", "Advanced"])
 
 mymodel = st.selectbox("Model", ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"])
-num_questions = st.slider("Number of Questions",min_value=1,max_value=20,value=num_questions,step=1)
+num_questions = st.slider("Number of Questions",min_value=1,max_value=20,step=1)
 
 key = st.secrets['GROQ_API_KEY']
 
-prompt = "give 5 frequently asked interview questions with answers for the job role" + role + " with " + difficulty + "difficulty level"
+prompt = "give +nq frequently asked interview questions with answers for the job role" + role + " with " + difficulty + "difficulty level"
 
 client = Groq(api_key = key)
 
