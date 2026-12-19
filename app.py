@@ -1,3 +1,4 @@
+
 import streamlit as st
 from groq import Groq
 
@@ -79,7 +80,7 @@ elif section == "Profile":
 
   st.sidebar.write("**Name:** Jeevan Reddy")
   st.sidebar.write("**USN:** 1SV24AI020")
-  st.sidebar.write("**CGPA:** 8.0")
+  st.sidebar.write("**CGPA:** 8.5")
   st.sidebar.write("**College:** Shridevi Institute of Engineering and Technology")
   st.sidebar.write("**University:** Visvesvaraya Technological University")
   st.sidebar.write("**Degree:** Bachelor of Engineering")
@@ -177,7 +178,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader(" Activities and Achievements")
+  st.sidebar.subheader("🏆 Activities and Achievements")
 
   st.sidebar.markdown("""
   - Bengaluru Tech Summit 2026 presentation
@@ -190,7 +191,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader(" Personal Strengths")
+  st.sidebar.subheader("🌟 Personal Strengths")
 
   st.sidebar.markdown("""
   - Problem-solving
@@ -205,7 +206,7 @@ elif section == "Profile":
 
   st.sidebar.divider()
 
-  st.sidebar.subheader("Career Objectives")
+  st.sidebar.subheader("🎯 Career Objectives")
 
   st.sidebar.write("""
   To become an AI Engineer and Quantitative Developer specializing in Artificial Intelligence, Machine Learning, Generative AI and Financial Technology.
