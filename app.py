@@ -9,3 +9,4 @@ st.caption("Launched by Jeevan Reddy")
 
 st.caption("This application generates Questions and answers for interviews")
 
+role = st.selectbox("JOb role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineering", "Devops Engineer", "Network Engineer"])
